@@ -33,6 +33,6 @@ MASTER_PORT=2131
 
 2. Start the client with the following command 
 ```shell=
-docker run --rm -it --env-file .env -v client_files:/client project2ds/client /bin/sh
+sudo docker run --rm -it --env-file .env -v client_files:/client project2ds/client /bin/sh
 # python /client.py
 ```
